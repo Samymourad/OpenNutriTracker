@@ -133,7 +133,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "appDescription": MessageLookupByLibrary.simpleMessage(
             "OpenNutriTracker是一款免费开源的卡路里和营养追踪应用，尊重您的隐私。"),
         "appLicenseLabel": MessageLookupByLibrary.simpleMessage("GPL-3.0 许可证"),
-        "appTitle": MessageLookupByLibrary.simpleMessage("OpenNutriTracker"),
+        "appTitle": MessageLookupByLibrary.simpleMessage("NutriTrack"),
         "appVersionName": m0,
         "baseQuantityLabel":
             MessageLookupByLibrary.simpleMessage("基础数量 (克/毫升)"),
@@ -1062,7 +1062,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "notificationsPermissionDeniedSnack":
             MessageLookupByLibrary.simpleMessage("通知权限被拒绝。"),
         "notificationsDailyReminderTitle":
-            MessageLookupByLibrary.simpleMessage("OpenNutriTracker"),
+            MessageLookupByLibrary.simpleMessage("NutriTrack"),
         "notificationsDailyReminderBody":
             MessageLookupByLibrary.simpleMessage("别忘了记录您今天的饮食！"),
         "settingsPrivacySettings": MessageLookupByLibrary.simpleMessage("隐私设置"),

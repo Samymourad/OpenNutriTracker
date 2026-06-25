@@ -136,7 +136,7 @@ class MessageLookup extends MessageLookupByLibrary {
             "OpenNutriTracker je bezplatná open-source aplikácia na sledovanie kalórií a živín, ktorá rešpektuje vaše súkromie."),
         "appLicenseLabel":
             MessageLookupByLibrary.simpleMessage("Licencia GPL-3.0"),
-        "appTitle": MessageLookupByLibrary.simpleMessage("OpenNutriTracker"),
+        "appTitle": MessageLookupByLibrary.simpleMessage("NutriTrack"),
         "appVersionName": m0,
         "baseQuantityLabel":
             MessageLookupByLibrary.simpleMessage("Základné množstvo (g/ml)"),
@@ -1122,7 +1122,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "notificationsPermissionDeniedSnack":
             MessageLookupByLibrary.simpleMessage("Povolenie pre upozornenia bolo zamietnuté."),
         "notificationsDailyReminderTitle":
-            MessageLookupByLibrary.simpleMessage("OpenNutriTracker"),
+            MessageLookupByLibrary.simpleMessage("NutriTrack"),
         "notificationsDailyReminderBody":
             MessageLookupByLibrary.simpleMessage("Nezabudnite si dnes zapísať svoje jedlá!"),
         "settingsPrivacySettings":

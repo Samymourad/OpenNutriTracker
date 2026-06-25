@@ -140,7 +140,7 @@ class MessageLookup extends MessageLookupByLibrary {
             "OpenNutriTracker ist ein kostenloser und  quelloffener Kalorien- und Nährstofftracker, der Ihre Privatsphäre respektiert."),
         "appLicenseLabel":
             MessageLookupByLibrary.simpleMessage("GPL-3.0 Lizenz"),
-        "appTitle": MessageLookupByLibrary.simpleMessage("OpenNutriTracker"),
+        "appTitle": MessageLookupByLibrary.simpleMessage("NutriTrack"),
         "appVersionName": m0,
         "baseQuantityLabel":
             MessageLookupByLibrary.simpleMessage("Grundmenge (g/ml)"),
@@ -1225,7 +1225,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "notificationsPermissionDeniedSnack":
             MessageLookupByLibrary.simpleMessage("Benachrichtigungsberechtigung verweigert."),
         "notificationsDailyReminderTitle":
-            MessageLookupByLibrary.simpleMessage("OpenNutriTracker"),
+            MessageLookupByLibrary.simpleMessage("NutriTrack"),
         "notificationsDailyReminderBody":
             MessageLookupByLibrary.simpleMessage("Vergiss nicht, heute deine Mahlzeiten zu protokollieren!"),
         "settingsPrivacySettings":

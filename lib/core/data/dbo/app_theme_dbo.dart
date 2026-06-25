@@ -12,7 +12,7 @@ enum AppThemeDBO {
   @HiveField(2)
   system;
 
-  static AppThemeDBO get defaultTheme => AppThemeDBO.system;
+  static AppThemeDBO get defaultTheme => AppThemeDBO.dark;
 
   factory AppThemeDBO.fromAppThemeEntity(AppThemeEntity entity) {
     AppThemeDBO dbo;

@@ -121,7 +121,7 @@
   "alphaVersionName": "[Alpha]",
   "appDescription": "OpenNutriTracker to darmowy tracker kalorii i składników odżywczych o otwartym kodzie źródłowym, który szanuje Twoją prywatność.",
   "appLicenseLabel": "Licencja GPL-3.0",
-  "appTitle": "OpenNutriTracker",
+  "appTitle": "NutriTrack",
   "appVersionName": "Wersja {versionNumber}",
   "barcodeInvalidEan13CheckDigit": "Ten 13-cyfrowy kod kreskowy wygląda na błędnie wpisany: ostatnia cyfra nie pasuje do pozostałych",
   "baseQuantityLabel": "Podstawowa ilość (g/ml)",

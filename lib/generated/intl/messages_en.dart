@@ -136,7 +136,7 @@ class MessageLookup extends MessageLookupByLibrary {
             "OpenNutriTracker is a free and open-source calorie and nutrient tracker that respects your privacy."),
         "appLicenseLabel":
             MessageLookupByLibrary.simpleMessage("GPL-3.0 license"),
-        "appTitle": MessageLookupByLibrary.simpleMessage("OpenNutriTracker"),
+        "appTitle": MessageLookupByLibrary.simpleMessage("NutriTrack"),
         "appVersionName": m0,
         "baseQuantityLabel":
             MessageLookupByLibrary.simpleMessage("Base quantity (g/ml)"),
@@ -1196,7 +1196,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "notificationsPermissionDeniedSnack":
             MessageLookupByLibrary.simpleMessage("Notification permission denied."),
         "notificationsDailyReminderTitle":
-            MessageLookupByLibrary.simpleMessage("OpenNutriTracker"),
+            MessageLookupByLibrary.simpleMessage("NutriTrack"),
         "notificationsDailyReminderBody":
             MessageLookupByLibrary.simpleMessage("Don\'t forget to log your meals today!"),
         "settingsReportErrorLabel":

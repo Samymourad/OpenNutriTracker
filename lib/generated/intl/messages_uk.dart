@@ -138,7 +138,7 @@ class MessageLookup extends MessageLookupByLibrary {
             "OpenNutriTracker — це безкоштовний трекер калорій та поживних речовин з відкритим кодом, який поважає вашу конфіденційність і не містить реклами"),
         "appLicenseLabel":
             MessageLookupByLibrary.simpleMessage("Ліцензія GPL-3.0"),
-        "appTitle": MessageLookupByLibrary.simpleMessage("OpenNutriTracker"),
+        "appTitle": MessageLookupByLibrary.simpleMessage("NutriTrack"),
         "appVersionName": m0,
         "baseQuantityLabel":
             MessageLookupByLibrary.simpleMessage("Базова кількість (г/мл)"),
@@ -1215,7 +1215,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "notificationsPermissionDeniedSnack":
             MessageLookupByLibrary.simpleMessage("У дозволі на сповіщення відмовлено."),
         "notificationsDailyReminderTitle":
-            MessageLookupByLibrary.simpleMessage("OpenNutriTracker"),
+            MessageLookupByLibrary.simpleMessage("NutriTrack"),
         "notificationsDailyReminderBody":
             MessageLookupByLibrary.simpleMessage("Не забудьте сьогодні записати свої страви!"),
         "settingsPrivacySettings": MessageLookupByLibrary.simpleMessage(
