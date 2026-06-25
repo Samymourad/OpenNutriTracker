@@ -64,3 +64,4 @@ result
 
 # Fastlane / Bundler — local gem install path (bundle config set path vendor/bundle)
 ios/vendor/
+.github/
